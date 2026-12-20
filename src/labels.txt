@@ -1,0 +1,53 @@
+# key | English | Italiano | Nederlands | Português
+language|English|Italiano|Nederlands|Português
+title|Patanjali’s Yoga Sutras|Gli Yoga Sutra di Patanjali|De Yogasoetra’s van Patanjali|Os Sutras do Ioga de Patanjali
+subtitle|195 Sutras with condensed commentary|195 sutra con commento sintetico|195 soetra’s met beknopte toelichting|195 sutras com comentários abreviados
+home|Home|Inizio|Start|Início
+main|Secrets of Meditation|Segreti della meditazione|Geheimen van meditatie|Segredos da meditação
+gallery|Gallery|Galleria|Galerij|Galeria
+links|Related links|Collegamenti|Meer lezen|Ligações
+theme|Light theme|Tema chiaro|Licht thema|Tema claro
+lang|Language|Lingua|Taal|Idioma
+motion|Animate the meditation artwork|Anima la figura in meditazione|De mediterende figuur animeren|Animar a figura em meditação
+start|Start reading|Inizia a leggere|Begin met lezen|Começar a ler
+find|Find a Sutra|Cerca un sutra|Zoek een soetra|Procurar um sutra
+resume|Continue reading|Riprendi la lettura|Verder lezen|Continuar a ler
+index|Sutras|Sutra|Soetra’s|Sutras
+single|Sutra|Sutra|Soetra|Sutra
+chapters|The four books|I quattro libri|De vier boeken|Os quatro livros
+all|All 195 Sutras|Tutti i 195 sutra|Alle 195 soetra’s|Os 195 sutras
+book1|Contemplation|Contemplazione|Contemplatie|Contemplação
+book2|Practice|Pratica|Beoefening|Prática
+book3|Accomplishments|Realizzazioni|Verworvenheden|Realizações
+book4|Absoluteness|Assolutezza|Het absolute|O absoluto
+sub1|The mind and its stillness|La mente e la sua quiete|De geest en zijn stilte|A mente e a sua quietude
+sub2|The eight limbs of yoga|Gli otto rami dello yoga|Het achtvoudige pad van yoga|Os oito membros do ioga
+sub3|Concentration and its powers|La concentrazione e i suoi poteri|Concentratie en haar krachten|A concentração e os seus poderes
+sub4|The freedom of the witness|La libertà del testimone|De vrijheid van de getuige|A liberdade da testemunha
+flow|Read continuously|Lettura continua|Doorlopend lezen|Leitura contínua
+one|One Sutra at a time|Un sutra alla volta|Eén soetra tegelijk|Um sutra de cada vez
+settings|Reading settings|Impostazioni di lettura|Leesinstellingen|Opções de leitura
+size|Text size|Dimensione del testo|Tekstgrootte|Tamanho do texto
+spacing|Line spacing|Interlinea|Regelafstand|Espaçamento entre linhas
+quiet|Silence mode|Modalità silenzio|Stille modus|Modo silencioso
+close|Close|Chiudi|Sluiten|Fechar
+search|Search by number or text|Cerca per numero o testo|Zoek op nummer of tekst|Procurar por número ou texto
+empty|No Sutras found. Try a number like 02.03 or another word.|Nessun sutra trovato. Prova con un numero come 02.03 o un’altra parola.|Geen soetra’s gevonden. Probeer een nummer zoals 02.03 of een ander woord.|Nenhum sutra encontrado. Experimente um número como 02.03 ou outra palavra.
+volume|Volume|Volume|Deel|Volume
+chapter|Chapter|Capitolo|Hoofdstuk|Capítulo
+prev|Previous|Precedente|Vorige|Anterior
+next|Next|Successivo|Volgende|Seguinte
+page|Page|Pagina|Pagina|Página
+view|Open in PDF|Apri nel PDF|Open in pdf|Abrir no PDF
+listen|Listen|Ascolta|Luisteren|Ouvir
+stop|Stop|Interrompi|Stoppen|Parar
+voice|Read this Sutra aloud|Leggi questo sutra ad alta voce|Deze soetra voorlezen|Ler este sutra em voz alta
+error|No voice is available for this language on this device.|Nessuna voce disponibile per questa lingua sul dispositivo.|Dit apparaat heeft geen stem voor deze taal.|Este dispositivo não tem uma voz disponível para este idioma.
+return|Back to the four books|Torna ai quattro libri|Terug naar de vier boeken|Voltar aos quatro livros
+credits|Condensed commentary|Commento sintetico|Beknopte toelichting|Comentários abreviados
+translation|English edition|Traduzione dall’inglese con IA|AI-vertaling uit het Engels|Tradução do inglês com IA
+books|Books|Libri|Boeken|Livros
+any|All books|Tutti i libri|Alle boeken|Todos os livros
+share|Copy link|Copia link|Link kopiëren|Copiar ligação
+copied|Link copied|Link copiato|Link gekopieerd|Ligação copiada
+reset|Reset|Ripristina|Herstellen|Repor

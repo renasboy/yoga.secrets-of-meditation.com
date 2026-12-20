@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="$code">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$title — Ego Programus</title>
+<meta name="description" content="$title · $subtitle">
+<meta name="theme-color" content="#072026">
+<link rel="canonical" href="$canonical">
+$alternates
+<link rel="alternate" hreflang="x-default" href="$site">
+<meta property="og:type" content="book">
+<meta property="og:title" content="$title">
+<meta property="og:description" content="$subtitle">
+<meta property="og:url" content="$canonical">
+<meta property="og:image" content="${site}assets/yoga-sutras.png">
+<link rel="icon" href="${base}favicon.ico">
+<link rel="icon" href="${base}assets/meditation.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
+<link rel="stylesheet" href="${base}assets/book.css">
+<script>try{if(localStorage.getItem('yoga-theme')==='light')document.documentElement.classList.add('pearl')}catch{}</script>
+<script defer src="${base}assets/book.js"></script>
+<noscript><style>.js-only,#theme,.lang,.settings,#binary,.search{display:none!important}.cover{display:block}#reader{display:block!important}.intro{max-width:560px;margin:auto}article{border-top:1px solid var(--line)}</style></noscript>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<a class="signature" href="#home" aria-label="$home — Ego Programus">$signature<span>Ego Programus</span></a>
+<button id="contents" class="js-only" aria-haspopup="dialog" aria-controls="toc">$index</button>
+<nav class="links" aria-label="$links">$externals</nav>
+<button id="settings" title="$settings" aria-label="$settings" aria-haspopup="dialog">Aa</button>
+<label class="lang"><span>$short</span><select id="lang" aria-label="$lang">$options</select></label>
+<button id="theme" aria-pressed="false" aria-label="$theme" title="$theme">$switch</button>
+</div>
+<div id="progress"></div>
+</header>
+<main>
+<section id="home" class="wrap">
+<div class="cover">
+<div class="intro">
+<h1><a id="wordmark" href="${base}assets/yoga-sutras.png" target="_blank" rel="noopener"><img src="${base}assets/yoga-sutras.png" alt="Patanjali’s Yoga Sutras" lang="en" width="1774" height="887" fetchpriority="high"></a></h1>
+$localtitle
+<p>$subtitle</p>
+<div class="actions">
+<a class="pill primary" href="#01.01">$start <span aria-hidden="true">→</span></a>
+<button class="pill search js-only" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>$find</button>
+</div>
+<a id="resume" hidden>$resume · <span></span></a>
+</div>
+<button id="binary" aria-label="$motion" aria-pressed="false">$binary</button>
+</div>
+<div class="sectiontitle"><h2>$chapters</h2><button class="all js-only" aria-haspopup="dialog">$all <span aria-hidden="true">↓</span></button></div>
+<div class="groups">$sections</div>
+<a href="#all-01.01" class="continuous js-only">$flow <span aria-hidden="true">→</span></a>
+<noscript><nav>$langlinks</nav></noscript>
+</section>
+<div id="reader">
+<div id="tools">
+<button id="speak" title="$voice" data-start="$listen" data-stop="$stop" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>$listen</span></button>
+<button id="copy" title="$share" aria-label="$share" data-copied="$copied" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-3-3 2-2a4.25 4.25 0 1 1 6 6l-3 3a4.25 4.25 0 0 1-6 0m3 3-2 2a4.25 4.25 0 0 1-6-6l3-3a4.25 4.25 0 0 1 6 0"/></svg></button>
+</div>
+<div id="status" role="status" hidden data-error="$error"></div>
+$articles
+<a href="#home" class="flow-end">$return</a>
+</div>
+</main>
+<footer class="wrap"><nav aria-label="$links">$externals</nav><div>$translation_note<span id="year">2026</span> · Ego Programus</div></footer>
+<dialog id="toc" aria-labelledby="toc-title">
+<div class="sticky"><div class="titlebar"><h2 id="toc-title">$index</h2><button class="close" aria-label="$close">×</button></div>
+<div class="finder"><input type="search" id="query" placeholder="$search" aria-label="$search" autocomplete="off" spellcheck="false">
+<label class="filter"><select id="book" aria-label="$books"><option value="">$any</option>$filter_options</select></label></div></div>
+<p class="empty" role="status" hidden>$empty</p>
+$groups
+<nav aria-label="$links">$externals</nav>
+</dialog>
+<dialog id="prefs" aria-labelledby="prefs-title">
+<div class="titlebar"><h2 id="prefs-title">$settings</h2><button class="close" aria-label="$close">×</button></div>
+<label>$size <output for="size"></output><input id="size" type="range" min="16" max="30" step="1" value="21"></label>
+<label>$spacing <output for="spacing"></output><input id="spacing" type="range" min="1.35" max="2.15" step=".05" value="1.65"></label>
+<div class="actions"><button class="pill" id="quiet">$quiet</button><button id="reset">$reset</button></div>
+<a href="#all-01.01" id="mode" data-one="$one" data-all="$flow">$flow</a>
+</dialog>
+<button id="escape" aria-label="$close · $quiet" title="$close">×</button>
+<div id="dock">
+<nav aria-label="$index">
+<a id="prev" href="#home" data-label="$prev" data-home="$home"><span aria-hidden="true">‹</span> <b>$prev</b> <em></em></a>
+<button id="place" aria-haspopup="dialog" aria-label="$index"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.4M3 12h.4M3 18h.4"/></svg><span></span></button>
+<a id="next" href="#home" data-label="$next" data-home="$home"><em></em> <b>$next</b> <span aria-hidden="true">›</span></a>
+</nav>
+</div>
+</body>
+</html>
